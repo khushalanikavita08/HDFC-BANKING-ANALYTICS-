@@ -96,6 +96,8 @@ A quick look at all four pages of the report - **Home, Deposit & Target Performa
 <p align="center">
   <img src="assets/sample_output.png" alt="Sample Output - All Dashboard Pages" width="95%"/>
 </p>
+![Uploading sample_output (2).png…]()
+
 
 ---
 
