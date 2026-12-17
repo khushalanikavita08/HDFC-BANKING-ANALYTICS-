@@ -127,6 +127,8 @@ KPI cards show Deposit Amount, Deposit Target, Achievement % and Transaction YoY
 <p align="center">
   <img src="assets/02_deposit_target.png" alt="Deposit and Target Performance" width="90%"/>
 </p>
+<h2 align="center"><a href="DEPOSIT TARGET PAGE 1.png">💰 DEPOSIT VS TARGET — CLICK HERE</a></h2>
+
 
 | 📊 Visual | 📝 What it shows |
 |---|---|
@@ -152,6 +154,9 @@ Users can see the portfolio by product, outstanding amounts, EMI collection tren
 <p align="center">
   <img src="assets/03_loan_portfolio.png" alt="Loan Portfolio Overview" width="90%"/>
 </p>
+<h2 align="center"><a href="LOAN PORTFOLIO PAGE 2 .png">🏦 LOAN PORTFOLIO — CLICK HERE</a></h2>
+
+
 
 | 📊 Visual | 📝 What it shows |
 |---|---|
@@ -178,6 +183,7 @@ It highlights total branches, total transactions, average transaction value and 
 <p align="center">
   <img src="assets/04_branch_performance.png" alt="Branch Performance" width="90%"/>
 </p>
+<h2 align="center"><a href="BRANCH PERFORMANCE .png">🏢 BRANCH PERFORMANCE — CLICK HERE</a></h2>
 
 | 📊 Visual | 📝 What it shows |
 |---|---|
