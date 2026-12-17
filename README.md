@@ -125,7 +125,7 @@ A side navigation bar is available on every page, so users can switch between da
 ## 🎬 Demo Video
 
 > 🎬 Add your video link here after uploading it: `[Watch the demo](https://your-video-link)`
->
+><h2 align="center"><a href="https://drive.google.com/file/d/1I9Nlqu4uTrI6N9eILezaBjGgHS89b2rE/view?usp=sharing">🎬 WATCH VIDEO — CLICK HERE</a></h2>
 
 
 
