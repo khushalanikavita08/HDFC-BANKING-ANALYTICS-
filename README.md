@@ -96,7 +96,7 @@ A quick look at all four pages of the report - **Home, Deposit & Target Performa
 <p align="center">
   <img src="assets/sample_output.png" alt="Sample Output - All Dashboard Pages" width="95%"/>
 </p>
-![Uploading sample_output (2).png…]()
+<img width="1610" height="952" alt="sample_output (2)" src="https://github.com/user-attachments/assets/ca03e4bb-9aef-4198-a14c-b019b8237f8d" />
 
 
 ---
@@ -110,8 +110,10 @@ The Home page is the **landing page and navigation hub** of the report. It has a
 A side navigation bar is available on every page, so users can switch between dashboards in one click.
 
 <p align="center">
-  <img src="assets/01_home.png" alt="Home Page" width="90%"/>
-</p>
+  </p>
+  ![Uploading sample_output (2).png…]()
+
+  
 <h2 align="center"><a href="HOME PAGE PR 3 .png">🏠 HOME PAGE — CLICK HERE</a></h2>
 
 
