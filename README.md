@@ -110,6 +110,9 @@ A side navigation bar is available on every page, so users can switch between da
 <p align="center">
   <img src="assets/01_home.png" alt="Home Page" width="90%"/>
 </p>
+<h2 align="center"><a href="HOME PAGE PR 3 .png">🏠 HOME PAGE — CLICK HERE</a></h2>
+
+
 
 ---
 
