@@ -104,6 +104,8 @@ A quick look at all four pages of the report - **Home, Deposit & Target Performa
 <a id="home"></a>
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:03163F,55:0056A0,100:6EC8FF&text=HOME%20PAGE&fontColor=FFFFFF&fontSize=40&fontAlignY=38&desc=Navigation%20hub%20of%20the%20report&descSize=18&descAlignY=62&section=header" alt="Home Page" width="100%"/></p>
 
+ 
+
 ## 🏠 Home Page
 
 The Home page is the **landing page and navigation hub** of the report. It has a welcome message and three clickable cards that open the Deposit, Loan and Branch dashboards.
@@ -115,6 +117,15 @@ A side navigation bar is available on every page, so users can switch between da
 
   
 <h2 align="center"><a href="HOME PAGE PR 3 .png">🏠 HOME PAGE — CLICK HERE</a></h2>
+
+
+<a id="demo"></a>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:03163F,55:0056A0,100:6EC8FF&text=DEMO%20VIDEO&fontColor=FFFFFF&fontSize=40&fontAlignY=38&desc=Walkthrough%20of%20the%20report&descSize=18&descAlignY=62&section=header" alt="Demo Video" width="100%"/></p>
+
+## 🎬 Demo Video
+
+> 🎬 Add your video link here after uploading it: `[Watch the demo](https://your-video-link)`
+>
 
 
 
